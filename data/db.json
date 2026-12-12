@@ -1,0 +1,425 @@
+{
+ "meta": {
+  "seq": {
+   "customer": 3,
+   "address": 3,
+   "order": 1000,
+   "conversation": 0,
+   "menu": 15,
+   "restaurant": 3,
+   "branch": 3,
+   "feedback": 0
+  }
+ },
+ "settings": {
+  "groupName": "مطاعم الندى (تجريبي)",
+  "currency": "ج.م",
+  "paymentMethods": [
+   "كاش عند الاستلام",
+   "فيزا عند الاستلام"
+  ],
+  "retentionDays": 30,
+  "demoMode": true,
+  "ownerPasswordHash": "dec1559b7aff37339e0addfc56ecb5ff:b0eff7f4b308d9415f36ebde542cf92a6719dc6abf7137e64508c089f4e9b247",
+  "llm": {
+   "enabled": false,
+   "mode": "fallback",
+   "url": "http://127.0.0.1:11434",
+   "model": "qwen2.5:7b",
+   "timeoutMs": 20000
+  }
+ },
+ "restaurants": [
+  {
+   "id": 1,
+   "name": "برجر ستيشن",
+   "slug": "burger",
+   "desc": "برجر وساندويتشات",
+   "passwordHash": "ba0e3b60949d53b66c7acdc40fdf261d:bd69b4e19e235be49da7e83b0f860956b10b55f126ecb4eb5d261321043bf330",
+   "active": true
+  },
+  {
+   "id": 2,
+   "name": "مشويات الفيروز",
+   "slug": "grill",
+   "desc": "مشويات وأطباق شرقية",
+   "passwordHash": "ec6e72ea9ced4c18e17fcad93bbe17d6:6a9b79276c59ee208dbde01af2cdaa8810acfea6d5506bd5ead879986d26f7c9",
+   "active": true
+  },
+  {
+   "id": 3,
+   "name": "بيتزا ديلي",
+   "slug": "pizza",
+   "desc": "بيتزا ومكرونة",
+   "passwordHash": "6e8b32f16e5fb253c4fd6c75b2be04db:447bfa034d9c0b2b23ff2c1509f35ab8eb83dfd4bad2ddd872e6ca28704210d3",
+   "active": true
+  }
+ ],
+ "branches": [
+  {
+   "id": 1,
+   "name": "فرع المعادي",
+   "areas": [
+    "المعادي",
+    "دجلة",
+    "زهراء المعادي"
+   ],
+   "fee": 25,
+   "etaMinutes": 40
+  },
+  {
+   "id": 2,
+   "name": "فرع مدينة نصر",
+   "areas": [
+    "مدينة نصر",
+    "مصر الجديدة",
+    "التجمع"
+   ],
+   "fee": 30,
+   "etaMinutes": 45
+  },
+  {
+   "id": 3,
+   "name": "فرع الجيزة",
+   "areas": [
+    "الدقي",
+    "المهندسين",
+    "الجيزة",
+    "الهرم"
+   ],
+   "fee": 25,
+   "etaMinutes": 40
+  }
+ ],
+ "menu": [
+  {
+   "id": 1,
+   "restaurantId": 1,
+   "category": "برجر",
+   "name": "تشيز برجر",
+   "price": 95,
+   "ingredients": [
+    "لحم بقري",
+    "جبنة شيدر",
+    "خس",
+    "طماطم",
+    "بصل",
+    "صوص خاص",
+    "عيش بريوش"
+   ],
+   "aliases": [
+    "تشيز",
+    "برجر جبنة",
+    "برجر"
+   ],
+   "available": true
+  },
+  {
+   "id": 2,
+   "restaurantId": 1,
+   "category": "برجر",
+   "name": "دبل برجر",
+   "price": 130,
+   "ingredients": [
+    "لحمتين بقري",
+    "جبنة شيدر",
+    "مخلل",
+    "بصل",
+    "صوص خاص",
+    "عيش بريوش"
+   ],
+   "aliases": [
+    "دبل",
+    "برجر"
+   ],
+   "available": true
+  },
+  {
+   "id": 3,
+   "restaurantId": 1,
+   "category": "برجر",
+   "name": "تشيكن برجر",
+   "price": 85,
+   "ingredients": [
+    "صدر دجاج مقرمش",
+    "خس",
+    "مايونيز",
+    "مخلل",
+    "عيش بريوش"
+   ],
+   "aliases": [
+    "تشيكن",
+    "برجر فراخ",
+    "برجر"
+   ],
+   "available": true
+  },
+  {
+   "id": 4,
+   "restaurantId": 1,
+   "category": "جانبية",
+   "name": "بطاطس",
+   "price": 35,
+   "ingredients": [
+    "بطاطس",
+    "ملح"
+   ],
+   "aliases": [
+    "بطاطس مقلية"
+   ],
+   "available": true
+  },
+  {
+   "id": 5,
+   "restaurantId": 1,
+   "category": "مشروبات",
+   "name": "بيبسي",
+   "price": 20,
+   "ingredients": [
+    "مشروب غازي"
+   ],
+   "aliases": [
+    "بيبسي علبه"
+   ],
+   "available": true
+  },
+  {
+   "id": 6,
+   "restaurantId": 2,
+   "category": "مشويات",
+   "name": "كباب نص كيلو",
+   "price": 280,
+   "ingredients": [
+    "لحم ضأن مفروم",
+    "بقدونس",
+    "بصل",
+    "بهارات",
+    "عيش",
+    "طحينة",
+    "سلطة"
+   ],
+   "aliases": [
+    "كباب",
+    "كباب نص"
+   ],
+   "available": true
+  },
+  {
+   "id": 7,
+   "restaurantId": 2,
+   "category": "مشويات",
+   "name": "كفتة نص كيلو",
+   "price": 240,
+   "ingredients": [
+    "لحم بقري مفروم",
+    "بقدونس",
+    "بصل",
+    "بهارات",
+    "عيش",
+    "طحينة",
+    "سلطة"
+   ],
+   "aliases": [
+    "كفته",
+    "كفتة"
+   ],
+   "available": true
+  },
+  {
+   "id": 8,
+   "restaurantId": 2,
+   "category": "مشويات",
+   "name": "فراخ مشوية",
+   "price": 150,
+   "ingredients": [
+    "فراخ",
+    "بهارات",
+    "ثوم",
+    "عيش",
+    "ثومية"
+   ],
+   "aliases": [
+    "فرخه",
+    "فراخ",
+    "دجاج مشوي"
+   ],
+   "available": true
+  },
+  {
+   "id": 9,
+   "restaurantId": 2,
+   "category": "سلطات",
+   "name": "سلطة بلدي",
+   "price": 30,
+   "ingredients": [
+    "خيار",
+    "طماطم",
+    "بصل",
+    "خس",
+    "عصير ليمون"
+   ],
+   "aliases": [
+    "سلطه",
+    "سلطة"
+   ],
+   "available": true
+  },
+  {
+   "id": 10,
+   "restaurantId": 2,
+   "category": "مقبلات",
+   "name": "حمص بالطحينة",
+   "price": 40,
+   "ingredients": [
+    "حمص",
+    "طحينة",
+    "ليمون",
+    "زيت زيتون"
+   ],
+   "aliases": [
+    "حمص"
+   ],
+   "available": true
+  },
+  {
+   "id": 11,
+   "restaurantId": 3,
+   "category": "بيتزا",
+   "name": "مارجريتا وسط",
+   "price": 120,
+   "ingredients": [
+    "عجينة",
+    "صلصة طماطم",
+    "جبنة موزاريلا",
+    "ريحان"
+   ],
+   "aliases": [
+    "مارجريتا",
+    "بيتزا"
+   ],
+   "available": true
+  },
+  {
+   "id": 12,
+   "restaurantId": 3,
+   "category": "بيتزا",
+   "name": "بيبروني وسط",
+   "price": 150,
+   "ingredients": [
+    "عجينة",
+    "صلصة طماطم",
+    "جبنة موزاريلا",
+    "بيبروني"
+   ],
+   "aliases": [
+    "بيبروني",
+    "بيتزا"
+   ],
+   "available": true
+  },
+  {
+   "id": 13,
+   "restaurantId": 3,
+   "category": "بيتزا",
+   "name": "سوبريم كبير",
+   "price": 210,
+   "ingredients": [
+    "عجينة",
+    "صلصة طماطم",
+    "جبنة موزاريلا",
+    "بيبروني",
+    "فلفل رومي",
+    "زيتون",
+    "مشروم",
+    "بصل"
+   ],
+   "aliases": [
+    "سوبريم",
+    "بيتزا"
+   ],
+   "available": true
+  },
+  {
+   "id": 14,
+   "restaurantId": 3,
+   "category": "مكرونة",
+   "name": "مكرونة ألفريدو",
+   "price": 110,
+   "ingredients": [
+    "مكرونة بنا",
+    "صوص كريمة",
+    "صدر دجاج",
+    "جبنة بارميزان",
+    "مشروم"
+   ],
+   "aliases": [
+    "الفريدو",
+    "مكرونة"
+   ],
+   "available": true
+  },
+  {
+   "id": 15,
+   "restaurantId": 3,
+   "category": "مشروبات",
+   "name": "عصير برتقال",
+   "price": 40,
+   "ingredients": [
+    "برتقال طازج"
+   ],
+   "aliases": [
+    "برتقال"
+   ],
+   "available": true
+  }
+ ],
+ "customers": [
+  {
+   "id": 1,
+   "phone": "01000000001",
+   "name": "سامي حسن",
+   "addresses": [
+    {
+     "id": 1,
+     "label": "البيت",
+     "text": "شارع 9، عمارة 12، الدور 3، شقة 7",
+     "area": "المعادي",
+     "isDefault": true
+    },
+    {
+     "id": 2,
+     "label": "الشغل",
+     "text": "برج الأمل، شارع التحرير، الدور 5",
+     "area": "الدقي",
+     "isDefault": false
+    }
+   ],
+   "createdAt": 1797101069272
+  },
+  {
+   "id": 2,
+   "phone": "01000000002",
+   "name": "منى علي",
+   "addresses": [
+    {
+     "id": 3,
+     "label": "البيت",
+     "text": "شارع مصطفى النحاس، عمارة 4، شقة 15",
+     "area": "مدينة نصر",
+     "isDefault": true
+    }
+   ],
+   "createdAt": 1797101069272
+  },
+  {
+   "id": 3,
+   "phone": "01000000003",
+   "name": "كريم محمود",
+   "addresses": [],
+   "createdAt": 1797101069272
+  }
+ ],
+ "orders": [],
+ "conversations": [],
+ "feedback": []
+}
