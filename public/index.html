@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مساعد الطلبات</title><link rel="stylesheet" href="/app.css"></head>
+<body>
+<div id="start" class="card start">
+  <h2 id="gname">مساعد الطلبات</h2>
+  <p>نسخة تجريبية. في التشغيل الحقيقي يأتي رقم العميل من قناة الواتساب أو الاتصال، ولا يكتبه العميل.</p>
+  <label>اختر عميلًا تجريبيًا أو اكتب رقمًا جديدًا</label>
+  <div class="row"><select id="demo"></select></div>
+  <div class="row"><input id="phone" inputmode="tel" placeholder="01000000001" dir="ltr" style="width:200px"> <button class="btn" id="go">ابدأ المحادثة</button></div>
+  <div id="serr" class="err"></div>
+  <p class="note">كل الأسماء والأرقام والعناوين هنا وهمية. <a href="/admin">لوحة التحكم</a></p>
+</div>
+<div id="chat" class="chat-wrap" hidden>
+  <div class="chat-head"><span id="ch">مساعد الطلبات</span><small id="cp"></small></div>
+  <div class="msgs" id="msgs"></div>
+  <div class="chips" id="chips"></div>
+  <form class="chat-in" id="form"><input id="txt" autocomplete="off" placeholder="اكتب رسالتك…"><button class="btn">إرسال</button></form>
+</div>
+<script src="/chat.js"></script></body></html>
