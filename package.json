@@ -1,0 +1,8 @@
+{
+  "name": "matam-ai",
+  "version": "1.0.0",
+  "description": "نظام خدمة عملاء بالذكاء الاصطناعي لمجموعة مطاعم (نسخة تجريبية)",
+  "scripts": { "start": "node src/server.js", "test": "node --test test/bot.test.js test/api.test.js", "reset-data": "node -e \"require('fs').rmSync('data/db.json',{force:true})\"" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
