@@ -45,7 +45,7 @@ npm run reset-data          # يمسح data/db.json
 
 ### الملفات الجاهزة على Drive
 
-https://drive.google.com/drive/folders/1w56mXOXMnU4M76E5cgaNfFFcEN8SMSB4
+Packaged builds and binaries are available from the project owner.
 
 - `matam-ai-restaurants.zip` نسخة السيرفر
 - `matam-ai-wordpress.zip` نسخة ووردبريس
@@ -94,7 +94,7 @@ Not tested:
 
 ### Files on Drive
 
-https://drive.google.com/drive/folders/1w56mXOXMnU4M76E5cgaNfFFcEN8SMSB4
+Packaged builds and binaries are available from the project owner.
 
 - `matam-ai-restaurants.zip`: the server build
 - `matam-ai-wordpress.zip`: the WordPress build
